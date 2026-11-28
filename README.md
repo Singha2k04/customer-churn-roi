@@ -10,10 +10,10 @@ Telco Customer Churn (IBM sample dataset) from Kaggle: 7,043 customers.
 Cleaning, exploratory analysis, logistic regression, ROI scenarios, Power BI dashboard.
 
 ## Results
-- Overall churn: __%
-- Month-to-month churn: __%
-- ROC-AUC: __ | Recall: __ | Precision: __
-- Estimated net revenue benefit (test group): __
+- Overall churn: 26.54%
+- Month-to-month churn: 42.7%
+- ROC-AUC: 0.84 | Recall: 0.78 | Precision: 0.50
+- Estimated net revenue benefit (test group): 30.5% (About 139,131)
 
 ## Recommendation
 __
