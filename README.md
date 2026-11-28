@@ -30,4 +30,4 @@ ROI assumes offer cost 50, success rate 30% and 12 extra months. It counts reven
 - churn_presentation.pdf
 
 ## Tools
-Python, pandas, scikit-learn, matplotlib, Power BI
+Python, pandas, scikit-learn, matplotlib, Power BI, Google Notebook, GitHub.
